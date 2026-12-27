@@ -30,5 +30,3 @@
 <p>
   <a href="https://github.com/aryanlocal233"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=aryanlocal233&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=aryanlocal233&amp;skin=blueprint-cad&amp;mode=light" alt="aryanlocal233's contribution space shooter" width="100%"></picture></a>
 </p>
-
-<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=aryanlocal233">GitSkins</a></sub>
