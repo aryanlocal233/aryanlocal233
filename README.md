@@ -22,7 +22,11 @@ DEVELOPER PROFILE
 <tr>
 <td width="60%" valign="top">
 
-Aryan Singh
+<p align="center">
+<img src="https://avatars.githubusercontent.com/u/258473105?s=400&u=e37f5f316b78130a93a597ae0934c9dc468bfeda&v=4" width="150" height="150" alt="Aryan Singh" />
+</p>
+
+<h2 align="center">Aryan Singh</h2>
 
 Username: aryanlocal233
 
@@ -92,7 +96,7 @@ SELECTED REPOSITORIES
 
 J.A.R.V.I.S
 
-![Repository](https://img.shields.io/badge/Repository-J.A.R.V.I.S-C98265?style=flat-square&labelColor=6B5143)
+!Repository
 
 A high-fidelity, movie-accurate AI Desktop Assistant built in Python.
 
@@ -100,14 +104,14 @@ Language: Python
 
 Focus: AI Desktop Assistant
 
-View Repository
+<a href="https://github.com/aryanlocal233/J.A.R.V.I.S">View Repository →</a>
 
 </td>
 <td width="50%" valign="top">
 
 AIRI
 
-![Repository](https://img.shields.io/badge/Repository-AIRI-B08968?style=flat-square&labelColor=6B5143)
+!Repository
 
 A self-hosted, user-owned Grok Companion, a container of souls of waifu and cyber livings.
 
@@ -115,7 +119,7 @@ Language: TypeScript
 
 Focus: AI Companion
 
-View Repository
+<a href="https://github.com/aryanlocal233/AIRI">View Repository →</a>
 
 </td>
 </tr>
@@ -124,7 +128,7 @@ View Repository
 
 day-trader-skill
 
-![Repository](https://img.shields.io/badge/Repository-day--trader--skill-A3A88B?style=flat-square&labelColor=6B5143)
+!Repository
 
 11 Claude skills for day trading: scanning thousands of charts, tracking breaking news, and monitoring market activity.
 
@@ -132,7 +136,7 @@ Language: Python
 
 Focus: Trading Analysis
 
-View Repository
+<a href="https://github.com/aryanlocal233/day-trader-skill">View Repository →</a>
 
 </td>
 <td width="50%" valign="top">
@@ -143,7 +147,7 @@ Explore my other repositories, experiments, and development projects.
 
 Repository collection: Public projects and ongoing experiments.
 
-Explore All Repositories
+<a href="https://github.com/aryanlocal233?tab=repositories">Explore All Repositories →</a>
 
 </td>
 </tr>
